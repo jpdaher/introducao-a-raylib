@@ -1,0 +1,28 @@
+SHADERS DO CAPÍTULO 19
+
+Todos usam GLSL 330 e o vertex shader padrão da raylib.
+Não exigem uniformes adicionais enviados pelo programa.
+Alvo: janela e textura de renderização fixas de 640 x 480 pixels.
+Para experimentar outro efeito, troque somente o caminho passado a
+CarregarPosProcessamento em jogo.c e compile novamente.
+
+Origem: raylib, Ramon Santamaria e colaboradores.
+Revisão: c7cb7fb311df9c78b7bb2c08161469919cfc8cc7
+https://github.com/raysan5/raylib/tree/c7cb7fb311df9c78b7bb2c08161469919cfc8cc7/examples/shaders/resources/shaders/glsl330
+
+grayscale.fs: algoritmo original; comentários explicativos removidos neste pacote.
+scanlines.fs: versão adaptada do original; dimensões 640x480, contraste suavizado das linhas e alfa da
+imagem preservado para evitar mistura com o quadro anterior.
+bloom.fs: versão adaptada do original; dimensões 640x480. É um brilho
+simples de exemplo, não uma implementação completa de bloom por várias passagens.
+Esses três arquivos seguem a licença zlib/libpng em LICENSE-raylib.txt.
+
+vignette.fs: implementação original fornecida com o livro, dedicada ao
+domínio público sob CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+As imagens de comparação foram capturadas com estes mesmos arquivos.
+A câmera foi aproximada apenas nas quatro comparações e na referência
+sem efeito, para facilitar a visualização dos personagens.
+
+Nesta distribuição, os comentários explicativos dos shaders foram retirados.
+Os avisos legais foram preservados e os cálculos dos filtros continuam iguais.

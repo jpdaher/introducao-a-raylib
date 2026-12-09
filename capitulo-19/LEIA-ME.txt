@@ -1,0 +1,20 @@
+CAPÍTULO 19 - PÓS-PROCESSAMENTO
+
+Execute a partir desta pasta, para encontrar assets e recordes.json.
+Use a Makefile com o GCC do w64devkit e a raylib estática configurada
+como nos capítulos anteriores. A raylib deve oferecer OpenGL 3.3.
+A yyjson acompanha o exemplo como yyjson.h e yyjson.c em bibliotecas.
+Sua implementação é compilada junto do jogo, como no capítulo 18.
+
+O exemplo final aplica scanlines somente à cena da fase. O menu inicial,
+a interface e as opções de conclusão/derrota são desenhados fora do shader.
+Os controles e as regras são os mesmos do capítulo anterior.
+
+Troque o caminho assets/shaders/scanlines.fs em InicializarJogo para
+assets/shaders/grayscale.fs, vignette.fs ou bloom.fs se quiser testar
+os outros filtros, depois recompile. Não é preciso trocar a Makefile.
+A pasta assets/shaders registra as licenças e adaptações dos arquivos.
+A janela é fixa em 640x480 e os filtros fornecidos estão preparados para ela.
+
+O efeito individual em personagens é um desafio no livro; não está
+implementado no código final, conforme a proposta do capítulo.
